@@ -1,75 +1,35 @@
-<div align="center">
-  <a href="https://purizastudio.com">
-    <img src="./assets/profile-banner.svg" width="100%" alt="Puriza Studio — Independent creative studio">
-  </a>
+<a href="https://purizastudio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/puriza-studio-white.svg">
+    <img src="./assets/puriza-studio-dark.svg" width="300" alt="Puriza Studio">
+  </picture>
+</a>
 
-  <h2>Hi, I'm Puriza.</h2>
-  <p><strong>Independent Developer &amp; Founder of Puriza Studio</strong></p>
-  <p>
-    <a href="https://purizastudio.com">Studio Website</a>
-    &nbsp;·&nbsp;
-    <a href="https://purizagames.com">Games Website</a>
-    &nbsp;·&nbsp;
-    <a href="https://store.steampowered.com/app/2847290/">Steam</a>
-  </p>
-</div>
+## Hi, I'm Puriza 👋
 
-## About me
+I'm an independent game developer based in South Korea. I run [Puriza Studio](https://purizastudio.com) and release my games under its game development label, [Puriza Games](https://purizagames.com).
 
-I'm an independent developer based in South Korea, working at the intersection of **software, games, and creative expression**. I founded Puriza Studio to bring these interests together through independent development and digital production.
+I work mostly in **C++ and Unreal Engine**. I'm especially interested in how lighting and sound guide a player through a space, and how those same techniques work on stage.
 
-My interests extend beyond games to real-time graphics, simulation, and technology for performance and interactive media.
+### 🛠 Languages & tools
 
-## Studio &amp; brands
+<p>
+  <img src="https://skillicons.dev/icons?i=unreal,cpp,cs,unity,blender,rider,git&amp;perline=7" height="40" alt="Unreal Engine, C++, C#, Unity, Blender, Rider and Git">
+</p>
 
-### Puriza Studio
+<details>
+  <summary>Web development &amp; other tools</summary>
 
-An independent creative studio bringing together software development, digital content, and creative technology. Puriza Studio is the parent brand for my development and creative activities.
+  <br>
+  <img src="https://skillicons.dev/icons?i=ts,js,astro,react,cloudflare,githubactions&amp;perline=6" height="36" alt="TypeScript, JavaScript, Astro, React, Cloudflare and GitHub Actions">
 
-[Explore Puriza Studio](https://purizastudio.com)
+</details>
 
-<table>
-  <tr>
-    <td width="38%" align="center" valign="middle">
-      <a href="https://purizagames.com">
-        <img src="https://i.ibb.co/LzdgfRF8/puriza-Games-Logo-4.png" width="235" alt="Puriza Games">
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>Puriza Games</h3>
-      <p><sub>GAME DEVELOPMENT BRAND OF PURIZA STUDIO</sub></p>
-      <p>Developing immersive, atmospheric games and interactive experiences.</p>
-      <a href="https://purizagames.com"><strong>Visit Puriza Games</strong></a>
-    </td>
-  </tr>
-</table>
+### 🎮 Released game
 
-## Selected work
+**[THE MAZE: In Dark](https://store.steampowered.com/app/2847290/)** · Puriza Games  
+`Unreal Engine 5` `Psychological horror` `Stealth`
 
-<table>
-  <tr>
-    <td width="54%" valign="middle">
-      <a href="https://store.steampowered.com/app/2847290/">
-        <img src="https://i.ibb.co/j9VX7v9g/The-Maze-Main-Logo.png" width="100%" alt="THE MAZE: In Dark — Game logo">
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>THE MAZE: In Dark</h3>
-      <p><code>Released</code> &nbsp; <code>Unreal Engine</code></p>
-      <p>A psychological horror and survival game. Explore an unfamiliar environment, solve puzzles, and evade a persistent threat.</p>
-      <a href="https://store.steampowered.com/app/2847290/"><strong>View on Steam</strong></a>
-    </td>
-  </tr>
-</table>
+Your flashlight helps you navigate the maze, but it can also give away your position. Solve puzzles and find a way out while your pursuer watches and listens.
 
-## Areas of focus
-
-| Game Development | Real-time Technology | Creative Production |
-| :--- | :--- | :--- |
-| Interactive systems and game engineering | Graphics, rendering, and simulation | Digital media and performance technology |
-
----
-
-<div align="center">
-  <sub>Puriza Studio &nbsp;·&nbsp; South Korea</sub>
-</div>
+[View on Steam ↗](https://store.steampowered.com/app/2847290/)
