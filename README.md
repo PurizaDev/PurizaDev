@@ -1,61 +1,75 @@
 <div align="center">
   <a href="https://purizastudio.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/puriza-studio-white.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/puriza-studio-dark.svg">
-      <img src="./assets/puriza-studio-dark.svg" alt="Puriza Studio" width="440">
-    </picture>
+    <img src="./assets/profile-banner.svg" width="100%" alt="Puriza Studio — Independent creative studio">
   </a>
 
-  <h3>Independent Developer &amp; Founder of Puriza Studio</h3>
-
-  <p>Game Development · Creative Technology · Digital Experiences</p>
-
+  <h2>Hi, I'm Puriza.</h2>
+  <p><strong>Independent Developer &amp; Founder of Puriza Studio</strong></p>
   <p>
-    <a href="https://purizastudio.com">Puriza Studio</a>
+    <a href="https://purizastudio.com">Studio Website</a>
     &nbsp;·&nbsp;
-    <a href="https://purizagames.com">Puriza Games</a>
+    <a href="https://purizagames.com">Games Website</a>
     &nbsp;·&nbsp;
     <a href="https://store.steampowered.com/app/2847290/">Steam</a>
   </p>
 </div>
 
----
-
 ## About me
 
-I'm **Puriza**, an independent developer based in South Korea and the founder of Puriza Studio.
+I'm an independent developer based in South Korea, working at the intersection of **software, games, and creative expression**. I founded Puriza Studio to bring these interests together through independent development and digital production.
 
-My work brings together game development, real-time technology, and creative expression. I'm interested in building interactive experiences that connect software, art, and performance.
+My interests extend beyond games to real-time graphics, simulation, and technology for performance and interactive media.
 
-## Puriza Studio
+## Studio &amp; brands
 
-Puriza Studio is an independent creative studio exploring the intersection of technology and digital content. It serves as the umbrella brand for my creative and development activities.
+### Puriza Studio
 
-### Puriza Games
+An independent creative studio bringing together software development, digital content, and creative technology. Puriza Studio is the parent brand for my development and creative activities.
 
-Puriza Games is the game development brand under Puriza Studio, focused on creating immersive, atmospheric, and interactive experiences.
+[Explore Puriza Studio](https://purizastudio.com)
 
-[Visit Puriza Studio](https://purizastudio.com) · [Visit Puriza Games](https://purizagames.com)
+<table>
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <a href="https://purizagames.com">
+        <img src="https://i.ibb.co/LzdgfRF8/puriza-Games-Logo-4.png" width="235" alt="Puriza Games">
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>Puriza Games</h3>
+      <p><sub>GAME DEVELOPMENT BRAND OF PURIZA STUDIO</sub></p>
+      <p>Developing immersive, atmospheric games and interactive experiences.</p>
+      <a href="https://purizagames.com"><strong>Visit Puriza Games</strong></a>
+    </td>
+  </tr>
+</table>
 
 ## Selected work
 
-### THE MAZE: In Dark
+<table>
+  <tr>
+    <td width="54%" valign="middle">
+      <a href="https://store.steampowered.com/app/2847290/">
+        <img src="https://i.ibb.co/j9VX7v9g/The-Maze-Main-Logo.png" width="100%" alt="THE MAZE: In Dark — Game logo">
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>THE MAZE: In Dark</h3>
+      <p><code>Released</code> &nbsp; <code>Unreal Engine</code></p>
+      <p>A psychological horror and survival game. Explore an unfamiliar environment, solve puzzles, and evade a persistent threat.</p>
+      <a href="https://store.steampowered.com/app/2847290/"><strong>View on Steam</strong></a>
+    </td>
+  </tr>
+</table>
 
-A psychological horror and survival game developed with Unreal Engine. Explore an unfamiliar environment, solve puzzles, and find a way out while evading a persistent threat.
+## Areas of focus
 
-**Released on Steam** · [View game](https://store.steampowered.com/app/2847290/)
-
-## Areas of interest
-
-- Game development and interactive systems
-- Real-time graphics and simulation
-- Digital content and performance technology
+| Game Development | Real-time Technology | Creative Production |
+| :--- | :--- | :--- |
+| Interactive systems and game engineering | Graphics, rendering, and simulation | Digital media and performance technology |
 
 ---
 
 <div align="center">
-
-**Puriza Studio** · South Korea
-
+  <sub>Puriza Studio &nbsp;·&nbsp; South Korea</sub>
 </div>
