@@ -1,35 +1,53 @@
-<a href="https://purizastudio.com">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/puriza-studio-white.svg">
-    <img src="./assets/puriza-studio-dark.svg" width="300" alt="Puriza Studio">
+    <img src="./assets/puriza-studio-dark.svg" width="350" alt="Puriza Studio">
   </picture>
-</a>
-
-## Hi, I'm Puriza 👋
-
-I'm an independent game developer based in South Korea. I run [Puriza Studio](https://purizastudio.com) and release my games under its game development label, [Puriza Games](https://purizagames.com).
-
-I work mostly in **C++ and Unreal Engine**. I'm especially interested in how lighting and sound guide a player through a space, and how those same techniques work on stage.
-
-### 🛠 Languages & tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=unreal,cpp,cs,unity,blender,rider,git&amp;perline=7" height="40" alt="Unreal Engine, C++, C#, Unity, Blender, Rider and Git">
 </p>
 
-<details>
-  <summary>Web development &amp; other tools</summary>
+<h2 align="center">Puriza · Game Developer</h2>
 
+<p align="center">
+  I build games in South Korea, with a focus on how light and sound guide players.<br>
+  I run <strong>Puriza Studio</strong> and release games under its label, <strong>Puriza Games</strong>.
+</p>
+
+<p align="center">
+  <a href="https://purizastudio.com"><img src="./assets/tags/studio.svg" alt="Puriza Studio" height="34"></a>
+  <a href="https://purizagames.com"><img src="./assets/tags/games.svg" alt="Puriza Games" height="34"></a>
+</p>
+
+<h3 align="center">Development Stack</h3>
+
+<p align="center">
+  <img src="./assets/tags/ue.svg" alt="Unreal Engine" height="26">
+  <img src="./assets/tags/cpp.svg" alt="C++" height="26">
+  <img src="./assets/tags/unity.svg" alt="Unity" height="26">
+  <img src="./assets/tags/cs.svg" alt="C#" height="26">
+  <img src="./assets/tags/blender.svg" alt="Blender" height="26">
   <br>
-  <img src="https://skillicons.dev/icons?i=ts,js,astro,react,cloudflare,githubactions&amp;perline=6" height="36" alt="TypeScript, JavaScript, Astro, React, Cloudflare and GitHub Actions">
+  <img src="./assets/tags/ts.svg" alt="TypeScript" height="26">
+  <img src="./assets/tags/astro.svg" alt="Astro" height="26">
+  <img src="./assets/tags/rider.svg" alt="Rider" height="26">
+  <img src="./assets/tags/git.svg" alt="Git" height="26">
+  <img src="./assets/tags/ci.svg" alt="GitHub Actions" height="26">
+</p>
 
-</details>
+<hr>
 
-### 🎮 Released game
+<h3 align="center">THE MAZE: In Dark</h3>
 
-**[THE MAZE: In Dark](https://store.steampowered.com/app/2847290/)** · Puriza Games  
-`Unreal Engine 5` `Psychological horror` `Stealth`
+<p align="center">
+  <img src="./assets/tags/released.svg" alt="Released" height="26">
+  <img src="./assets/tags/horror.svg" alt="Psychological Horror" height="26">
+  <img src="./assets/tags/stealth.svg" alt="Stealth" height="26">
+</p>
 
-Your flashlight helps you navigate the maze, but it can also give away your position. Solve puzzles and find a way out while your pursuer watches and listens.
+<p align="center">
+  Your flashlight helps you find a way out. It also gives you away.<br>
+  Solve puzzles and escape a pursuer who can see your light and hear your footsteps.
+</p>
 
-[View on Steam ↗](https://store.steampowered.com/app/2847290/)
+<p align="center">
+  <a href="https://store.steampowered.com/app/2847290/"><img src="./assets/tags/steam.svg" alt="View on Steam" height="34"></a>
+</p>
