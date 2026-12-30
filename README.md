@@ -1,85 +1,61 @@
 <div align="center">
-  <a href="https://github.com/Puriza0">
-    <img src="https://i.ibb.co/LzdgfRF8/puriza-Games-Logo-4.png" alt="Puriza Games Logo" width="500px">
+  <a href="https://purizastudio.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/puriza-studio-white.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/puriza-studio-dark.svg">
+      <img src="./assets/puriza-studio-dark.svg" alt="Puriza Studio" width="440">
+    </picture>
   </a>
 
-  <br><br>
+  <h3>Independent Developer &amp; Founder of Puriza Studio</h3>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Founder+of+Puriza+Games;Game+Client+Developer;Building+THE+MAZE" alt="Typing SVG" />
-  
-  <br>
+  <p>Game Development · Creative Technology · Digital Experiences</p>
 
   <p>
-    👋 <b>Hello, I'm Puriza.</b><br>
-    I am a <b>Game Client Developer</b> & <b>Student</b> in South Korea 🇰🇷.<br>
-    Founder of <b>Puriza Games</b>, focusing on creating immersive experiences.
+    <a href="https://purizastudio.com">Puriza Studio</a>
+    &nbsp;·&nbsp;
+    <a href="https://purizagames.com">Puriza Games</a>
+    &nbsp;·&nbsp;
+    <a href="https://store.steampowered.com/app/2847290/">Steam</a>
   </p>
 </div>
 
-<br>
+---
+
+## About me
+
+I'm **Puriza**, an independent developer based in South Korea and the founder of Puriza Studio.
+
+My work brings together game development, real-time technology, and creative expression. I'm interested in building interactive experiences that connect software, art, and performance.
+
+## Puriza Studio
+
+Puriza Studio is an independent creative studio exploring the intersection of technology and digital content. It serves as the umbrella brand for my creative and development activities.
+
+### Puriza Games
+
+Puriza Games is the game development brand under Puriza Studio, focused on creating immersive, atmospheric, and interactive experiences.
+
+[Visit Puriza Studio](https://purizastudio.com) · [Visit Puriza Games](https://purizagames.com)
+
+## Selected work
+
+### THE MAZE: In Dark
+
+A psychological horror and survival game developed with Unreal Engine. Explore an unfamiliar environment, solve puzzles, and find a way out while evading a persistent threat.
+
+**Released on Steam** · [View game](https://store.steampowered.com/app/2847290/)
+
+## Areas of interest
+
+- Game development and interactive systems
+- Real-time graphics and simulation
+- Digital content and performance technology
+
+---
 
 <div align="center">
-  <h2>🕹️ Developed Games</h2>
-  <br>
-  
-  <table>
-    <tr border="none">
-      <td width="450px" align="center" style="border: none; padding-right: 20px;">
-        <img src="https://i.ibb.co/j9VX7v9g/The-Maze-Main-Logo.png" alt="The Maze Logo" width="100%">
-      </td>
-      <td style="border: none; vertical-align: middle;">
-        <h3>🗝️ THE MAZE (in Dark)</h3>
-        <p>
-          A 3D Puzzle/Adventure game developed with <b>Unreal Engine 5</b>.<br>
-          Experience the mystery and find your way out in the dark.
-        </p>
-        <p>
-          <a href="https://store.steampowered.com/app/2847290/THE_MAZE__in_Dark/?l=koreana">
-            <img src="https://img.shields.io/badge/Available_on-Steam-000000?style=for-the-badge&logo=steam&logoColor=white"/>
-          </a>
-        </p>
-      </td>
-    </tr>
-  </table>
-</div>
 
-<br>
+**Puriza Studio** · South Korea
 
-<div align="center">
-  <h3>🛠️ Tech Stack & Tools</h3>
-  
-  <img src="https://img.shields.io/badge/Unreal Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-  <br><br>
-
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <br><br>
-
-  <img src="https://img.shields.io/badge/Visual Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blender-E86F00?style=for-the-badge&logo=blender&logoColor=white"/>
-  <br><br>
-
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</div>
-
-<br>
-
-<div align="center">
-  <h3>📊 GitHub Stats</h3>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Puriza0&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puriza0&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" height="180px"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Puriza0&style=flat-square&color=blueviolet&label=Profile+Views" alt="Profile views"/>
-  <br><br>
-  <p>© 2026 Puriza Games. All rights reserved.</p>
 </div>
